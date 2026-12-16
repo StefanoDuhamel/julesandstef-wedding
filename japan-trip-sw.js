@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'japan-trip-df6cd2b1bcf70c';
+const CACHE = 'japan-trip-3045a7fd519a92';
 const ASSETS = ['./japan-trip.html', './japan-trip.webmanifest', './japan-trip-192.png', './japan-trip-512.png'];
 const PAGE = new URL('./japan-trip.html', self.location).href;
 async function saveAll() {
